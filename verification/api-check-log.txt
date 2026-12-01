@@ -1,0 +1,15 @@
+PASS  GET /api/state 200 — status=200
+PASS  state playing, 0 guesses
+PASS  puzzleNumber matches UTC day
+PASS  stats empty
+PASS  nextPuzzleAt is a future ISO date
+PASS  unknown word rejected
+PASS  short word rejected
+PASS  uppercase normalized before validation
+PASS  wrong guess scored correctly — eval=["absent","absent","absent","present","absent"]
+PASS  state shows 1 scored guess
+PASS  winning guess -> won
+PASS  stats after win — {"played":1,"wins":1,"currentStreak":1,"maxStreak":1,"distribution":[0,1,0,0,0,0],"lastPlayedDate":"2026-11-28"}
+PASS  guess after finish rejected
+PASS  answer never leaks before it is guessed
+PASS  menu post-create navigates — https://reddit.com/r/testsub/comments/t3_newpost

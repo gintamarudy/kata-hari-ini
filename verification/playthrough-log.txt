@@ -1,0 +1,30 @@
+puzzle #20785 answer=tebal wrong=abadi,abaka,abang,abano,abate,abawi
+[server] READY http://127.0.0.1:3457/game.html
+--- scenario: WIN ---
+shot: shot-01-board.png
+shot: shot-01b-howto.png
+shot: shot-02-wrong.png
+shot: shot-03-win.png
+shot: shot-04-share.png
+--- scenario: LOSS (fresh server) ---
+[server] READY http://127.0.0.1:3457/game.html
+shot: shot-05-loss.png
+PASS  board loads, puzzle line shown — Puzzle #20785
+PASS  answer not in page text before guessing
+PASS  how-to opens
+PASS  how-to modal shows Cara Main
+PASS  how-to closes
+PASS  wrong guess scored (1 row coloured)
+PASS  wrong guess word shown on row 1 — abadi
+PASS  streak shows 1 after win — ? Kata Hari Ini 🔥 1
+PASS  win modal stats present
+PASS  share button present
+PASS  share text has emoji grid + puzzle number — Kata Hari Ini #20785 · 2/6
+🟨🟨⬜⬜⬜
+🟩🟩🟩🟩🟩
+PASS  share text does NOT leak the answer word
+PASS  loss modal shows stats
+PASS  loss modal does NOT reveal the answer
+PASS  6 rows scored
+PASS  streak resets to 0 after loss — ? Kata Hari Ini 🔥 0
+PASS  no page JS exceptions
